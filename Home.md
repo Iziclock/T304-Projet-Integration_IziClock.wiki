@@ -16,6 +16,6 @@ A REMPLIR
 ## Liens utiles
 * [Résumé de l'activité](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) # A REMPLIR
 * [Application](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) # A REMPLIR
-* [Gestionnaire de sources](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) # A REMPLIR
+* [Gestionnaire de sources](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/17.-Ressources)
 * [Gestionnaire de tâches](https://github.com/users/Nini1551/projects/8)
 * [Gestionnaire de temps](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) # A REMPLIR
