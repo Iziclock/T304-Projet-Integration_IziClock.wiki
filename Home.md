@@ -1,7 +1,7 @@
 # Projet - Réveil Intelligent - TROUVER UN NOM
 
 ## Résumé du projet
-A REMPLIR
+IziClock vise à automatiser un réveil optimal pour ses utilisateurs. Le projet comporte deux éléments : une application mobile et un réveil physique. L'application mobile se connecte aux calendriers en ligne de l'utilisateur (Google Calendar, Outlook, etc.) pour générer des alarmes basées sur les événements, avec des options de personnalisation du temps de préparation et du trajet. Le réveil physique, piloté par un Raspberry Pi V2, sonne à l'heure des alarmes et projette une balle pour inciter l'utilisateur à se lever. Pour éteindre l'alarme, il doit replacer la balle dans le réveil, qui fait également office de chargeur à induction.
 
 ## Membres du groupe
 * BRUGGER Alexandre *(Aleex8)*
