@@ -14,6 +14,9 @@
 
    - [05. Sprint 1](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/05.-Sprint-1)
    - [05. Sprint 2](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/05.-Sprint-2)
+   - [05. Sprint 3](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/05.-Sprint-3)
+   - [05. Sprint 4](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/05.-Sprint-4)
+   - [05. Sprint 5](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/05.-Sprint-5)
 
 6. [06. Technologies](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/06.-Technologies)
 
