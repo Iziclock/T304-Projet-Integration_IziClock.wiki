@@ -18,4 +18,4 @@ IziClock vise à automatiser un réveil optimal pour ses utilisateurs. Le projet
 * [Documentation Swagger de l'API](https://www.iziclock.be/swagger/index.html)
 * [Application](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) # A REMPLIR
 * [Gestionnaire de sources](https://github.com/Nini1551/T304-Projet-Integration_IziClock/wiki/17.-Ressources)
-* [Gestionnaire de tâches](https://github.com/users/Nini1551/projects/8)
+* [Gestionnaire de tâches](https://github.com/orgs/Iziclock/projects/2)
